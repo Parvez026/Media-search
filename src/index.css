@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+:root{
+    --c1:rgb(91, 178, 236);
+    --c2:rgb(254, 253, 153);
+    --c3:rgb(252, 183, 199);
+    --c4:rgb(202, 97, 128);
+}
+#bottom{
+    background: linear-gradient(transparent,rgba(0, 0, 0, 0));
+}
